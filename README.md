@@ -21,4 +21,6 @@ Java / Spring / Spring Boot / Spring Cloud / MyBatis · MySQL / PostgreSQL / Red
 Python / FastAPI · Vue / React / Ant Design · Docker / CI/CD
 Claude Code / Cursor / Codex（日常开发工具）
 
+两个系统是近两年独立开发，用 Python + AI 协作完成；Java / Spring 体系是此前 20 年的主线积累，A8 集团 TPTM 平台、金蝶 ERP 二次开发均在此体系上。
+
 📮 langman650@126.com
