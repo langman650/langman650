@@ -9,9 +9,9 @@
 |---|---|---|
 | [reconcile-agent](https://github.com/langman650/reconcile-agent) | 门店/总部/渠道/平台四方对账：自动取数、差异诊断、生成调整单、走审批流 | Python · FastAPI · SQLite · LLM |
 | [score-analyzer](https://github.com/langman650/score-analyzer) | 拍照识别成绩单与答题卡，自动判对错、分步解题、按知识点找薄弱点 | Python · FastAPI · qwen3-vl · Ollama |
+
+
 ![对账差异清单](https://raw.githubusercontent.com/langman650/reconcile-agent/main/docs/screenshots/diff-list.png)
-
-
 **在琢磨的事**
 
 把「AI 只提案、人审批、可回滚」这套设计落到财务对账和教学两个具体场景。
