@@ -28,14 +28,14 @@
 门店/总部/渠道/平台四方对账：自动取数、差异诊断、生成调整单、走审批流
 `Python` `FastAPI` `SQLite` `LLM`
 
-<img src="https://raw.githubusercontent.com/langman650/reconcile-agent/main/docs/screenshots/diff-list.png" width="680" alt="对账差异清单">
+<img src="assets/reconcile-diff.png" width="680" alt="对账差异清单">
 
 **[score-analyzer](https://github.com/langman650/score-analyzer)**
 
 拍照识别成绩单与答题卡，自动判对错、分步解题、按知识点找薄弱点
 `Python` `FastAPI` `qwen3-vl` `Ollama`
 
-<img src="https://raw.githubusercontent.com/langman650/score-analyzer/main/docs/screenshots/home.png" width="680" alt="成绩分析">
+<img src="assets/score-home.png" width="680" alt="成绩分析">
 
 **在琢磨的事**
 
